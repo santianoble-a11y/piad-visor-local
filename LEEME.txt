@@ -7,3 +7,8 @@ Incluye mapa con marcadores agrupados, filtros por provincia, distrito, delito, 
 Los datos no se suben ni guardan permanentemente; permanecen solo en memoria de esta pestaña. Al recargar se borran y hay que volver a agregarlos. La página/repo de GitHub son públicos: jamás subas archivos de datos, fotos, base de datos o información personal. Los mosaicos del mapa los solicita el navegador a OpenStreetMap, no se envían allí tus filas.
 
 Bibliotecas locales: SheetJS CE 0.20.3, Leaflet 1.9.4, Leaflet.markercluster 1.5.3, PDF.js 3.11.174.
+
+
+MÓDULO ANÁLISIS DE CASOS
+
+Incluye una sección independiente con mapa general de los casos cargados, búsqueda local por nombre, cédula/pasaporte, placa, número de causa/acta o parte web, conteo descriptivo de causas y ubicaciones de detención, y una gráfica de coincidencias verificables entre casos. Las relaciones se muestran como coincidencias de campos, no como prueba de identidad o vínculo. La carga sigue siendo acumulativa solo mientras la pestaña está abierta; recargar o cerrar borra los datos.
