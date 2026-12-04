@@ -11,4 +11,7 @@ Bibliotecas locales: SheetJS CE 0.20.3, Leaflet 1.9.4, Leaflet.markercluster 1.5
 
 MÓDULO ANÁLISIS DE CASOS
 
-Incluye una sección independiente con mapa general de los casos cargados, búsqueda local por nombre, cédula/pasaporte, placa, número de causa/acta o parte web, conteo descriptivo de causas y ubicaciones de detención, y una gráfica de coincidencias verificables entre casos. Las relaciones se muestran como coincidencias de campos, no como prueba de identidad o vínculo. La carga sigue siendo acumulativa solo mientras la pestaña está abierta; recargar o cerrar borra los datos.
+Incluye una pestaña de Análisis con un mapa único. Al buscar por una persona, la búsqueda reúne sus casos solo por cédula coincidente o nombre completo exacto; cada proceso aparece como rama independiente y muestra a sus co-detenidos registrados con nombre y cédula. La coincidencia no prueba identidad ni relación fuera del expediente. También permite búsquedas por placa, número de causa/acta o parte web y presenta conteos descriptivos de causas y lugares de detención.
+
+
+La carga sigue siendo acumulativa solo mientras la pestaña está abierta; recargar o cerrar borra los datos. Archivos y datos permanecen en memoria local del navegador, nunca se agregan al repositorio ni se envían a un servidor.
