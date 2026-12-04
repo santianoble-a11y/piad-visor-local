@@ -15,3 +15,6 @@ Incluye una pestaña de Análisis con un mapa único. Al buscar por una persona,
 
 
 La carga sigue siendo acumulativa solo mientras la pestaña está abierta; recargar o cerrar borra los datos. Archivos y datos permanecen en memoria local del navegador, nunca se agregan al repositorio ni se envían a un servidor.
+
+
+Navegación por pestañas: «Cargar datos» recibe Excel, PDF y fotos; «PIAD» conserva el visor anterior con mapa general, filtros, estadísticas, productividad, patrones, resultados y fichas; «Análisis» añade el mapa de análisis de persona, procesos independientes y co-detenidos. Al abrir un mapa se inicializa solo cuando su pestaña está visible.
